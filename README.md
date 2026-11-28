@@ -1,6 +1,9 @@
 # FINALMENTE-O-ROBO-TA-PRONTO
 Última versão, espero que ganhe alguma coisa.
 
+
+
+
 package Leclerc.com;
 import robocode.*;
 import robocode.util.Utils;
